@@ -11,39 +11,55 @@
 </head>
 <body>
   <header class="header" id="top">
-    <a class="brand" href="#top"><span class="brand-icon">M</span> MY <strong>DRIVING</strong></a>
-    <button class="menu-toggle" aria-label="Menyuni ochish" aria-expanded="false">☰</button>
-    <nav class="navigation" aria-label="Asosiy menyu">
+    <a class="brand" href="#top" aria-label="MY DRIVING bosh sahifa"><span class="brand-icon">M</span> MY <strong>DRIVING</strong></a>
+    <button class="menu-toggle" type="button" aria-label="Menyuni ochish" aria-expanded="false" aria-controls="navigation">☰</button>
+    <nav class="navigation" id="navigation" aria-label="Asosiy menyu">
       <a href="#about">Loyiha haqida</a><a href="#features">Imkoniyatlar</a><a href="#faq">Savollar</a>
     </nav>
-    <button class="theme-toggle" aria-label="Rang mavzusini almashtirish">☾</button>
+    <div class="header-actions"><button class="theme-toggle" type="button" aria-label="Qorong‘i mavzuni yoqish" title="Rang mavzusini almashtirish">☾</button><button class="login-open" type="button" data-open-login>Kirish</button></div>
   </header>
   <main>
     <section class="hero container" id="about">
-      <div class="hero-copy">
+      <div class="hero-copy reveal">
         <p class="eyebrow">O‘RGANING · MASHQ QILING · ISHONCH BILAN HAYDANG</p>
         <h1>Yo‘l qoidalarini<br>tushunib o‘rganing<span>.</span></h1>
         <p class="intro">MY DRIVING — O‘zbekiston haydovchilik nazariyasiga tayyorlanishga yordam beruvchi ta’lim platformasi. Maqsadimiz savollarni yodlatish emas, qoidalarni tushuntirish.</p>
         <a class="button" href="#features">Loyiha bilan tanishing <span>→</span></a>
         <p class="note">O‘zbek tilida · Telefon va kompyuterga mos</p>
       </div>
-      <div class="hero-card" aria-label="O‘rganish rejasining tasviri">
+      <div class="hero-card reveal" aria-label="O‘rganish rejasining tasviri">
         <div class="road-sign">!</div>
         <div class="study-card"><small>O‘RGANISH REJASI</small><h2>Bilim sari yo‘l</h2><p>Har bir qoida — xavfsiz yo‘l uchun.</p><div class="progress"><span></span></div></div>
         <span class="art-label">TUSHUNING · MASHQ QILING · RIVOJLANING</span>
       </div>
     </section>
     <section class="features container" id="features">
-      <p class="eyebrow">BILIMGA ASOSLANGAN TAYYORGARLIK</p><h2>Yodlash emas,<br><em>tushunib o‘rganish.</em></h2>
+      <p class="eyebrow reveal">BILIMGA ASOSLANGAN TAYYORGARLIK</p><h2 class="reveal">Yodlash emas,<br><em>tushunib o‘rganish.</em></h2>
       <div class="feature-grid">
-        <article><span>01 / DARSLIK</span><h3>Mavzularni tartib bilan</h3><p>Yo‘l qoidalarini bob va mavzularga ajratib o‘rganish rejalashtirilgan.</p></article>
-        <article><span>02 / MASHQLAR</span><h3>Bilimni sinab ko‘ring</h3><p>Mavzuga oid mashqlar bilan qoidalarni tushunib, bilimni mustahkamlang.</p></article>
-        <article><span>03 / RIVOJLANISH</span><h3>O‘z rivojingizni kuzating</h3><p>Keyingi bosqichlarda natijalar va qayta o‘rganiladigan mavzular ko‘rsatiladi.</p></article>
+        <article class="feature-card reveal"><span>01 / DARSLIK</span><h3>Mavzularni tartib bilan</h3><p>Yo‘l qoidalarini bob va mavzularga ajratib o‘rganish rejalashtirilgan.</p></article>
+        <article class="feature-card reveal"><span>02 / MASHQLAR</span><h3>Bilimni sinab ko‘ring</h3><p>Mavzuga oid mashqlar bilan qoidalarni tushunib, bilimni mustahkamlang.</p></article>
+        <article class="feature-card reveal"><span>03 / RIVOJLANISH</span><h3>O‘z rivojingizni kuzating</h3><p>Keyingi bosqichlarda natijalar va qayta o‘rganiladigan mavzular ko‘rsatiladi.</p></article>
       </div>
     </section>
-    <section class="notice"><div class="container"><div><p class="eyebrow">LOYIHA BOSQICHI</p><h2>Bu — birinchi qadam.</h2><p>Hozircha tanishtiruv sahifasi tayyorlanmoqda. Ro‘yxatdan o‘tish, haqiqiy darslar va testlar keyingi bosqichlarda qo‘shiladi.</p></div><a class="button button-light" href="https://t.me/JAX_DEV11" target="_blank" rel="noopener noreferrer">Telegram’da bog‘lanish ↗</a></div></section>
-    <section class="faq container" id="faq"><div><p class="eyebrow">YORDAM</p><h2>Ko‘p so‘raladigan savollar</h2></div><details><summary>Bu rasmiy davlat imtihonimi?</summary><p>Yo‘q. MY DRIVING tayyorgarlik platformasi bo‘lib, davlat imtihoni yoki haydovchilik guvohnomasini bermaydi.</p></details><details><summary>Saytda hozir nimalar ishlaydi?</summary><p>Hozircha loyiha tanishtiruv sahifasi. Ro‘yxatdan o‘tish, darslar va testlar hali ishlab chiqilmagan.</p></details></section>
+    <section class="notice"><div class="container reveal"><div><p class="eyebrow">LOYIHA BOSQICHI</p><h2>Bu — birinchi qadam.</h2><p>Hozircha tanishtiruv sahifasi tayyorlanmoqda. Ro‘yxatdan o‘tish, haqiqiy darslar va testlar keyingi bosqichlarda qo‘shiladi.</p></div><a class="button button-light" href="https://t.me/JAX_DEV11" target="_blank" rel="noopener noreferrer">Telegram’da bog‘lanish ↗</a></div></section>
+    <section class="faq container" id="faq"><div class="reveal"><p class="eyebrow">YORDAM</p><h2>Ko‘p so‘raladigan savollar</h2><p class="faq-hint">Savolni bosing — javob ochiladi.</p></div><div class="faq-list">
+      <details class="faq-item"><summary>Bu rasmiy davlat imtihonimi?<span aria-hidden="true">+</span></summary><p>Yo‘q. MY DRIVING tayyorgarlik platformasi bo‘lib, davlat imtihoni yoki haydovchilik guvohnomasini bermaydi.</p></details>
+      <details class="faq-item"><summary>Saytda hozir nimalar ishlaydi?<span aria-hidden="true">+</span></summary><p>Hozircha tanishtiruv sahifasi ishlaydi. Ro‘yxatdan o‘tish, darslar va testlar hali ishlab chiqilmoqda.</p></details>
+      <details class="faq-item"><summary>Telefon orqali ochiladimi?<span aria-hidden="true">+</span></summary><p>Ha, sahifa mobil telefon, planshet va kompyuterga moslashadi.</p></details>
+    </div></section>
   </main>
   <footer class="footer"><div class="container"><strong>MY DRIVING</strong><span>Telegram: <a href="https://t.me/JAX_DEV11" target="_blank" rel="noopener noreferrer">@JAX_DEV11</a> · <a href="tel:+998335167605">+998 33 516 76 05</a></span><span>© <span id="year"></span></span></div></footer>
+
+  <dialog class="login-dialog" aria-labelledby="login-title">
+    <button class="dialog-close" type="button" aria-label="Yopish">×</button>
+    <p class="eyebrow">MY DRIVING AKKAUNTI</p><h2 id="login-title">Xush kelibsiz</h2>
+    <p class="login-description">Kirish oynasining ko‘rinishi tayyor. Xavfsiz haqiqiy kirish backend qo‘shilgach ulanadi.</p>
+    <form class="login-form">
+      <label for="phone">Telefon raqami</label><input id="phone" name="phone" type="tel" autocomplete="tel" placeholder="+998 __ ___ __ __" required>
+      <label for="password">Parol</label><input id="password" name="password" type="password" autocomplete="current-password" placeholder="Parolingiz" required>
+      <button class="button login-submit" type="submit">Kirish <span>→</span></button>
+      <p class="login-status" role="status" aria-live="polite">Kirish hozircha faollashtirilmagan — backend keyingi bosqichda ulanadi. Bu forma ma’lumotlarni hech qayerga yubormaydi.</p>
+    </form>
+  </dialog>
 </body>
 </html>
