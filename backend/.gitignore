@@ -1,1 +1,6 @@
-
+# Never commit local secrets, generated dependencies, or local environment files.
+node_modules/
+.env
+.env.*
+!.env.example
+.DS_Store
